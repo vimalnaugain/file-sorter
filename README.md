@@ -9,7 +9,7 @@ Click **Run** for a preview of matching files in the selected source. Confirm **
 On macOS with the Xcode command-line tools installed:
 
 ```sh
-./build.sh
+bash build.sh
 ```
 
 This builds for the host architecture, signs locally, and runs the file sorting, Undo, preview, rules backup, and update tests. The app is at `build/File Sorter.app`. The app requires macOS 14 or later. Move it to Applications to use it as an installed app and enable **Settings → Open at login** if desired.
@@ -20,7 +20,7 @@ Build with this repository embedded so new installations check its release feed 
 
 ```sh
 FILE_SORTER_GITHUB_REPOSITORY=vimalnaugain/file-sorter \
-FILE_SORTER_VERSION=1.2.0 FILE_SORTER_BUILD_NUMBER=3 ./build.sh
+FILE_SORTER_VERSION=1.2.0 FILE_SORTER_BUILD_NUMBER=3 bash build.sh
 ditto -c -k --keepParent "build/File Sorter.app" File-Sorter-macOS.zip
 ```
 
